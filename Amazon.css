@@ -1,0 +1,324 @@
+*
+{
+    margin:0;
+    font-family:Arial;
+    border:border-box;
+}
+.navbar
+{
+    height:60px;
+    background-color: #0f1111;
+    color:white;
+    display: flex;
+    align-items:center;
+    justify-content: space-evenly;
+}
+.nav-logo
+{
+    height:50px;
+    width: 100px;
+
+}
+.nav-log
+{
+    background-image:url("amazon-img.jpg");
+    background-size:cover;
+    height:50px;
+    width:100%;
+    padding-right: 60px;
+    color:#2162A1;
+    filter: invert(1.5);/*to chane the image color black-white and orande-blue*/
+    align-items:center;
+}
+.border
+{
+    border:1.5px solid transparent;
+}
+.border:hover
+{
+    border: 1.5px solid white;
+}
+
+/*box-2*/
+
+.add-first
+{
+    color:#cccccc;
+    font-size:x-small;/*to chane the front size samller than the actual size of the front*/
+    padding-left:19px;
+}
+.add-second
+{
+    color:#ffffff;
+    font-weight: bold;
+}
+.add-icon
+{
+    display:flex;
+    align-items:center;
+    padding-right: 17px;
+}
+
+
+/**box-3**/
+
+.nav-search
+{
+    height:40px;
+    width: 620px;
+    color:#ffffff;
+    background-color: #0f1111;
+    display:flex;
+    border-radius: 3px;
+    justify-content: space-evenly;
+    margin-right: 15px;
+}
+.select-all
+{
+    background-color:#f3f3f3;
+    width: 50px;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border:none;
+}
+.select-item
+{
+    width:100%;
+    font-size: 1rem;
+    border:none;
+
+}
+.nav-button
+{
+    width: 45px;
+    height:40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    border: none;
+    font-size: 1.5rem;
+    background-color: rgb(19, 19, 185);
+
+}
+
+/**box-4**/
+
+/**box-5**/
+
+.hello
+{
+    font-size: 12px;
+}
+.nav-first
+{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/**box-6**/
+.hello2
+{
+    font-size: 12px;
+}
+.nav-first
+{
+    font-size: 14px;
+    font-weight: bold;
+}
+.nav-second
+{
+    font-weight: bold;
+}
+
+
+/**box-7**/
+.cart
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cart i
+{
+    font-size: 30px;
+}
+.cart-text
+{
+   font-size: 0.875rem; 
+   font-weight: bold;
+   position: relative;
+   bottom: 0.3px;
+}
+
+
+
+/**second-line**/
+.box2
+{
+    height: 40px;
+    color: white;
+    background-color: #043a3a;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-weight: 450px;
+    gap: 20px;
+
+    
+}
+.box2-icon
+{
+    margin-left: 10px;
+}
+
+.shop p
+{
+   display: inline;
+   margin-left: 10px;
+}
+.shop
+{
+    width: 70%;
+}
+.shop-details
+{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.hero-section
+{
+    background-image: url("hero-section.jpg");
+    background-size: cover;
+    background-color: rgb(191, 129, 191);
+    height: 550px;
+
+}
+.hero-div
+{
+    height: 40px;
+    font-size: 17px;
+    margin-left: 20px;
+    margin-right: 20px;
+    color: #0f1111;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 250px;
+}
+.hero-div a
+{
+   color: #007185;
+   text-decoration: none;
+}
+/*for hover propertie we have to define div's two times*/
+.hero-div a:hover
+{
+  text-decoration: underline;
+}
+
+/**shop section**/
+.shop-section
+{
+    display:flex;
+    justify-content: space-evenly;
+    background-color: white;
+    margin-left: 20px;
+    margin-right: 20px;
+    position: relative;
+    top: 270px;
+}
+.box
+{
+    border: 2px solid black;
+    height: 300px;
+    width: 23%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-left: 10px;  
+}
+.shop-section1
+{
+    display:flex;
+    justify-content: space-evenly;
+    background-color: white;
+    margin-left: 20px;
+    margin-right: 20px;
+    position: relative;
+    top: 80px;
+}
+.box-image
+{
+background-image: cover;
+height: 240px;
+width: 100%;
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+}
+
+/**footer**/
+.footer
+{
+    height: 49px;
+    background-color: #043a3a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 100px;
+}
+.info
+{
+    height: 200px;
+    color: white;
+    background-color: #0f1111;
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 100px;
+    padding-top: 30px;
+
+}
+ul a{
+    display: block;
+}
+.footer2
+{
+    height: 80px;
+    background-color: #0f1111;
+    color: #cccccc;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+    top: 101px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+}
+
+.detail
+{
+  height:30px;
+  width:70px;
+  background-image: url("amazon-img.jpg");
+  background-size: cover;
+  filter: invert(1.5);
+  display:flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.detail7
+{
+ background-color: #0f1111;
+ color: #cccccc;
+ border: none;
+
+}
